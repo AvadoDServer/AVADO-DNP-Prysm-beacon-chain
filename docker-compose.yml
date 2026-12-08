@@ -1,11 +1,11 @@
 version: '3.4'
 services:
   prysm-beacon-chain-mainnet.avado.dnp.dappnode.eth:
-    image: 'prysm-beacon-chain-mainnet.avado.dnp.dappnode.eth:0.0.89'
+    image: 'prysm-beacon-chain-mainnet.avado.dnp.dappnode.eth:0.0.90'
     build:
       context: ./build
       args:
-        PRYSM_VERSION: v7.3.3
+        PRYSM_VERSION: v7.4.0
     volumes:
       - 'data:/data'
     ports:
