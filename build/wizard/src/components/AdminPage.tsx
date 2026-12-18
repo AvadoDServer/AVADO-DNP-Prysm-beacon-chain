@@ -1,6 +1,7 @@
 import { RestApi } from "./shared/RestApi";
 import { DappManagerHelper } from "./shared/DappManagerHelper";
 import Logs from "./shared/Logs";
+import { adminUrl } from "./shared/pageAddress";
 import { useEffect, useState } from "react";
 import server_config from "../server_config.json";
 
@@ -47,7 +48,7 @@ const Comp = ({ api, dappManagerHelper }: Props) => {
                     )}
                     {dappManagerHelper && (
                         <li>
-                            <a href={`http://my.ava.do/#/Packages/${dappManagerHelper.packageName}/detail`} target="_blank" rel="noopener noreferrer">Avado package management page</a>
+                            <a href={`${adminUrl()}/#/Packages/${dappManagerHelper.packageName}/detail`} target="_blank" rel="noopener noreferrer">Avado package management page</a>
 
                         </li>
                     )}

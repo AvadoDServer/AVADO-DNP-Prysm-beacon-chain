@@ -1,9 +1,10 @@
 import React from "react";
+import { wampUrl } from "./pageAddress";
 
 const autobahn = require('autobahn-browser')
 
 function useWampSession(): any {
-    const url = "ws://wamp.my.ava.do:8080/ws";
+    const url = wampUrl();
     const realm = "dappnode_admin";
 
     const [wampSession, setWampSession] = React.useState<any>();

@@ -12,6 +12,7 @@ import Welcome from "./shared/Welcome";
 import { SettingsType } from "./shared/Types";
 import { RestApi } from "./shared/RestApi";
 import { useWampSession } from "./shared/useWampSession"
+import { monitorUrl } from "./shared/pageAddress";
 import { DappManagerHelper } from "./shared/DappManagerHelper";
 import FeeRecepientBanner from "./shared/FeeRecepientBanner";
 import ExecutionEngineBanner from "./shared/ExecutionEngineBanner";
@@ -36,7 +37,7 @@ const Comp = () => {
 
     const [api, setApi] = React.useState<RestApi | null>();
 
-    const apiUrl = `http://${packageUrl}:9999`;
+    const apiUrl = monitorUrl(packageUrl);
 
     const capitalizeFirstLetter = (name: string) => name.charAt(0).toUpperCase() + name.slice(1);
 
