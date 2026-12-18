@@ -4,6 +4,7 @@ import * as yup from 'yup';
 import { confirmAlert } from 'react-confirm-alert';
 import 'react-confirm-alert/src/react-confirm-alert.css'; // Import css
 import { Network, SettingsType } from "./shared/Types";
+import { adminUrl } from "./shared/pageAddress";
 import server_config from "../server_config.json"
 
 interface Props {
@@ -198,7 +199,7 @@ const Comp = ({ name, settings, defaultSettings, applySettingsChanges, installed
                                         Enable MEV-boost
                                     </label>
                                     {!installedPackages?.includes("mevboost.avado.dnp.dappnode.eth") && (
-                                        <a href="http://my.ava.do/#/installer">Install MEV-Boost package to enable this option</a>
+                                        <a href={`${adminUrl()}/#/installer`}>Install MEV-Boost package to enable this option</a>
                                     )}
                                 </div>
                             )}
